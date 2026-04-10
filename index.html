@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Pengurusan Produk</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Sistem Pengurusan Produk</h1>
+
+    <!-- Borang -->
+    <form id="productForm">
+        <input type="text" id="nama" placeholder="Nama Produk" required>
+
+        <select id="kategori" required>
+            <option value="">-- Pilih Kategori --</option>
+            <option value="Elektronik">Elektronik</option>
+            <option value="Makanan">Makanan</option>
+            <option value="Pakaian">Pakaian</option>
+            <option value="Peralatan Rumah">Peralatan Rumah</option>
+        </select>
+
+        <input type="number" id="harga" placeholder="Harga (RM)" required>
+
+        <button type="submit" class="add-btn">Tambah</button>
+    </form>
+
+    <!-- Jadual -->
+    <table>
+        <thead>
+            <tr>
+                <th>Nama Produk</th>
+                <th>Kategori</th>
+                <th>Harga (RM)</th>
+                <th>Tindakan</th>
+            </tr>
+        </thead>
+        <tbody id="productTable"></tbody>
+    </table>
+
+</div>
+
+<!-- Link JS -->
+<script src="app.js"></script>
+</body>
+</html>
